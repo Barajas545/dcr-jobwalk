@@ -1082,7 +1082,7 @@ export async function open(ctx) {
         { name: 'name', label: 'Job name', value: p.name },
         { name: 'address', label: 'Address', value: p.address, placeholder: 'Street, city' },
         { name: 'gc', label: 'GC / client', value: p.gc },
-        { name: 'number', label: 'DCR job #', value: p.number, placeholder: 'e.g. A302' },
+        { name: 'number', label: 'DCR job #', value: p.number, placeholder: 'e.g. A999' },
         { name: 'walkDate', label: 'Walk date', type: 'date', value: p.walkDate },
         { name: 'notes', label: 'Notes', type: 'textarea', value: p.notes, placeholder: 'Scope, contacts, access…' },
       ],

@@ -45,7 +45,7 @@ const POSE = {
 /** A job walk with every kind of thing in it. */
 async function makeFixture(name = 'Riverside / Lofts: "Phase 2"') {
   await settings.updateSettings({ userName: 'Cris Tester', units: 'imperial', stampExports: true });
-  const p = await store.createProject({ name, address: '1 Main St', gc: 'Acme GC', number: 'A302', walkDate: '2026-11-02', notes: 'Bring the <ladder>' });
+  const p = await store.createProject({ name, address: '1 Main St', gc: 'Acme GC', number: 'A999', walkDate: '2026-11-02', notes: 'Bring the <ladder>' });
   const l1 = p.activeLevelId;
   const l2 = (await store.addLevel(p.id, 'Level 2')).id;
   await store.setLevelPlan(p.id, l1, blob(3000, 1, 'image/png'), { width: 1200, height: 800, source: 'image', thumbBlob: blob(300, 2, 'image/jpeg') });

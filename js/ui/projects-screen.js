@@ -392,7 +392,7 @@ export async function open(ctx) {
           { name: 'name', label: 'Job name', value: values.name, placeholder: 'e.g. Riverside Lofts' },
           { name: 'address', label: 'Address', value: values.address, placeholder: 'Street, city' },
           { name: 'gc', label: 'GC / client', value: values.gc, placeholder: 'General contractor or owner' },
-          { name: 'number', label: 'DCR job #', value: values.number, placeholder: 'e.g. A302' },
+          { name: 'number', label: 'DCR job #', value: values.number, placeholder: 'e.g. A999' },
           { name: 'walkDate', label: 'Walk date', type: 'date', value: values.walkDate },
         ],
       });

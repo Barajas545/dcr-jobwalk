@@ -24,7 +24,7 @@
  * A new file the app loads goes in PROGRAM —
  * tests/sw-precache.test.mjs fails when one is missing or listed but absent.
  */
-const CACHE = 'jobwalk-v1';
+const CACHE = 'jobwalk-v2';
 const TILES = 'jobwalk-tiles-v1';
 const TILE_CAP = 3000;
 

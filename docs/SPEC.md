@@ -147,7 +147,7 @@ and exports — they are the API; do not touch `db.js` directly from UI).
 ```js
 {
   id: 'p_…', schema: 1,
-  name, address, gc, number /* DCR job # e.g. A302 */, walkDate /* 'YYYY-MM-DD' */, notes,
+  name, address, gc, number /* DCR job # e.g. A999 */, walkDate /* 'YYYY-MM-DD' */, notes,
   createdAt, updatedAt, deletedAt /* null | ms */, createdBy,
   origin: null | {lat, lng, setAt},   // local east/north origin; set ONCE (store.setOriginOnce)
   compassOffset: null | deg,          // true heading = magnetic heading + compassOffset
